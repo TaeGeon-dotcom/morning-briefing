@@ -77,6 +77,9 @@ class RenderDayTest(unittest.TestCase):
         out = render_day(sample(), "2026-12-21", None, "")
         self.assertIn("archive/2026-12-21.html", out)
 
+    def test_footer_explains_blindspot(self):
+        self.assertIn("찾지 못했다는 뜻", self.render(sample()))
+
     def test_source_links_open_safely(self):
         out = self.render(sample())
         self.assertIn('rel="noopener"', out)

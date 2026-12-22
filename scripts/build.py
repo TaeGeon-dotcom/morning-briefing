@@ -135,7 +135,7 @@ def render_day(data: dict, prev_date: str | None, next_date: str | None, asset_p
 <section class="toc"><h2>오늘의 이슈 {len(data["topics"])}</h2><ol>{toc}</ol></section>
 {topics}
 </main>
-<footer class="foot"><p>Claude가 여러 언론 보도를 모아 정리했습니다. 시각 분류는 참고용이며, 중요한 판단 전에는 원문 기사를 확인하세요.</p></footer>"""
+<footer class="foot"><p>Claude가 여러 언론 보도를 모아 정리했습니다. 시각 분류는 참고용입니다. '보도 없음'은 해당 성향 기사를 이번 수집에서 찾지 못했다는 뜻입니다. 중요한 판단 전에는 원문 기사를 확인하세요.</p></footer>"""
     return _page(f"{SITE_TITLE} · {korean_date(iso)}", body, asset_prefix)
 
 
