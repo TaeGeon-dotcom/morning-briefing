@@ -175,20 +175,20 @@ def build_site(root: Path) -> list[str]:
 
     days.sort(key=lambda d: d["date"])
     dates = [d["date"] for d in days]
-    (root / "archive").mkdir(exist_ok=True)
-    written = []
+    # 모든 페이지를 먼저 메모리에서 만들고, 전부 성공한 뒤에만 디스크에 쓴다.
+    pages: dict[Path, str] = {}
     for i, d in enumerate(days):
         prev_d = dates[i - 1] if i > 0 else None
         next_d = dates[i + 1] if i + 1 < len(dates) else None
-        path = root / "archive" / f"{d['date']}.html"
-        path.write_text(render_day(d, prev_d, next_d, "../"), encoding="utf-8")
-        written.append(str(path))
+        pages[root / "archive" / f"{d['date']}.html"] = render_day(d, prev_d, next_d, "../")
     latest_prev = dates[-2] if len(dates) > 1 else None
-    (root / "index.html").write_text(render_day(days[-1], latest_prev, None, ""), encoding="utf-8")
-    (root / "archive" / "index.html").write_text(render_archive(dates), encoding="utf-8")
-    written += [str(root / "index.html"), str(root / "archive" / "index.html")]
-    return written
+    pages[root / "index.html"] = render_day(days[-1], latest_prev, None, "")
+    pages[root / "archive" / "index.html"] = render_archive(dates)
 
+    (root / "archive").mkdir(exist_ok=True)
+    for path, html in pages.items():
+        path.write_text(html, encoding="utf-8", newline="\n")
+    return [str(p) for p in pages]
 
 if __name__ == "__main__":
     target = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent

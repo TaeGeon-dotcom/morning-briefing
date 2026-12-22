@@ -122,6 +122,24 @@ class BuildSiteTest(unittest.TestCase):
             build_site(self.root)
         self.assertFalse((self.root / "index.html").exists())
 
+    def test_bad_new_day_leaves_old_pages_untouched(self):
+        write(self.root, sample("2026-12-21"))
+        build_site(self.root)
+        before = (self.root / "archive" / "2026-12-21.html").read_text(encoding="utf-8")
+        bad = sample("2026-12-22")
+        bad["topics"][0]["watch"] = None
+        write(self.root, bad)
+        with self.assertRaises(SystemExit):
+            build_site(self.root)
+        after = (self.root / "archive" / "2026-12-21.html").read_text(encoding="utf-8")
+        self.assertEqual(before, after)
+
+    def test_href_escaped(self):
+        d = sample()
+        d["topics"][0]["perspectives"]["wire"]["sources"][0]["url"] = 'https://x.com/a?b=1&c="d'
+        out = render_day(d, None, None, "")
+        self.assertIn('href="https://x.com/a?b=1&amp;c=&quot;d"', out)
+
     def test_filename_date_mismatch_fails(self):
         d = sample("2026-12-22")
         write(self.root, d)

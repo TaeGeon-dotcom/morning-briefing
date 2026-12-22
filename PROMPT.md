@@ -9,8 +9,17 @@
 - **균형을 맞춥니다.** 한쪽 시각을 더 호의적으로 쓰지 않습니다. 각 시각은 그쪽 사람이 읽어도 "우리 입장을 공정하게 요약했다"고 느끼도록 씁니다.
 - 모든 글은 한국어로, 간결한 평서문(~다)으로 씁니다.
 
-## 1. 날짜
-한국 시간(KST) 기준 오늘 날짜를 `YYYY-MM-DD`로 정합니다. 예약 작업은 UTC 22:00에 실행되므로 UTC 날짜에 하루를 더한 날이 KST 오늘입니다. `TZ=Asia/Seoul date +%F`로 확인하세요.
+## 1. 준비와 날짜
+1. 최신 `main`에서 시작합니다.
+   ```bash
+   git checkout main && git pull --rebase origin main
+   ```
+2. 한국 시간(KST) 오늘 날짜를 아래 명령으로 구합니다. 시간대 데이터가 없어도 정확합니다.
+   ```bash
+   python3 -c "from datetime import datetime,timezone,timedelta;print(datetime.now(timezone(timedelta(hours=9))).date())"
+   ```
+   이 값을 이 문서의 `<날짜>`로 씁니다. 다른 방법(`date`, `TZ=...`)으로 날짜를 구하지 마세요.
+3. **어제 브리핑을 덮어쓰지 않도록** 확인합니다. `data/<날짜>.json`이 이미 있으면, 그 파일이 오늘 아침 이미 만든 것인지 `git log -1 --format=%cd -- data/<날짜>.json`으로 확인하세요. 오늘 만든 것이 아니라면 날짜 계산이 틀린 것이니 멈추고 보고합니다.
 
 ## 2. 이슈 후보 모으기 (지난 24시간)
 - 웹 검색으로 국내 주요 이슈를 찾습니다. 포털 주요 뉴스, 연합뉴스 주요 기사, 각 신문 1면이나 톱기사가 단서입니다.
@@ -48,11 +57,22 @@
 python scripts/build.py
 python -m unittest discover -s tests -t .
 ```
-빌드가 실패하면 오류 메시지대로 JSON을 고치고 다시 실행합니다. 테스트가 모두 통과해야 합니다.
+빌드가 실패하면 오류 메시지대로 JSON을 고치고 다시 실행합니다. 이렇게 **최대 5번까지** 시도합니다.
 
-## 7. 발행
+**5번 해도 통과하지 못하면 발행하지 않습니다.** 잘못된 파일이 남으면 다음 날부터 빌드가 모두 막히기 때문입니다.
 ```bash
-git add -A
-git commit -m "briefing: <날짜>"
-git push
+rm -f data/<날짜>.json
+git checkout -- index.html archive/
+git status   # 바뀐 파일이 없어야 함
 ```
+그다음 어떤 오류였는지 보고하고 끝냅니다. 커밋과 푸시는 하지 않습니다.
+
+## 7. 발행 (빌드와 테스트가 모두 성공했을 때만)
+```bash
+git add data/ index.html archive/
+git commit -m "briefing: <날짜>"
+git push origin main
+```
+- 반드시 `main` 브랜치에 푸시합니다. GitHub Pages는 `main`만 보여줍니다. 다른 브랜치(`claude/...` 등)에 있다면 `main`으로 옮겨 커밋하세요.
+- 푸시가 거부되면 `git pull --rebase origin main` 후 한 번만 다시 푸시합니다. 그래도 실패하면 오류를 보고합니다.
+- 마지막으로 `git log origin/main -1 --oneline`에 방금 커밋이 보이는지 확인합니다.

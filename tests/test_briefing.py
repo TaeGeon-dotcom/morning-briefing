@@ -57,6 +57,36 @@ class ValidateTest(unittest.TestCase):
         del d["topics"][0]["why_it_matters"]
         self.assertTrue(validate(d))
 
+    def test_null_watch_rejected(self):
+        d = sample()
+        d["topics"][0]["watch"] = None
+        self.assertTrue(validate(d))
+
+    def test_non_list_points_rejected(self):
+        d = sample()
+        d["topics"][0]["perspectives"]["conservative"]["points"] = 3
+        self.assertTrue(validate(d))
+
+    def test_string_points_rejected(self):
+        d = sample()
+        d["topics"][0]["perspectives"]["conservative"]["points"] = "ab"
+        self.assertTrue(validate(d))
+
+    def test_non_string_fact_item_rejected(self):
+        d = sample()
+        d["topics"][0]["facts"] = ["ok", {"x": 1}]
+        self.assertTrue(validate(d))
+
+    def test_calendar_invalid_date_rejected(self):
+        d = sample()
+        d["date"] = "2026-02-30"
+        self.assertTrue(validate(d))
+
+    def test_null_perspective_message_says_omit(self):
+        d = sample()
+        d["topics"][0]["perspectives"]["foreign"] = None
+        self.assertTrue(any("생략" in e for e in validate(d)), validate(d))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,7 @@
 """하루치 브리핑 JSON 로드와 스키마 검증."""
 import json
 import re
+from datetime import date as Date
 from pathlib import Path
 
 PERSPECTIVE_KEYS = ("conservative", "progressive", "wire", "foreign")
@@ -17,6 +18,13 @@ def load(path: Path) -> dict:
 
 def _nonempty_str(v) -> bool:
     return isinstance(v, str) and v.strip() != ""
+
+
+def _optional_str_list(v, where: str, name: str) -> list[str]:
+    """선택 필드: 키가 있다면 비어 있지 않은 문자열들의 리스트여야 한다."""
+    if not isinstance(v, list) or not all(_nonempty_str(x) for x in v):
+        return [f"{where}: {name}는 문자열 목록이어야 함 (없으면 키를 생략)"]
+    return []
 
 
 def _validate_source(src, where: str) -> list[str]:
@@ -39,8 +47,10 @@ def _validate_topic(t, n: int) -> list[str]:
     errors = [f"{where}: {k} 없음" for k in REQUIRED_TEXT if not _nonempty_str(t.get(k))]
 
     facts = t.get("facts")
-    if not isinstance(facts, list) or not any(_nonempty_str(f) for f in facts):
-        errors.append(f"{where}: facts 비어 있음")
+    if not isinstance(facts, list) or not facts or not all(_nonempty_str(f) for f in facts):
+        errors.append(f"{where}: facts는 비어 있지 않은 문자열 목록이어야 함")
+    if "watch" in t:
+        errors += _optional_str_list(t["watch"], where, "watch")
 
     persp = t.get("perspectives")
     if not isinstance(persp, dict):
@@ -54,7 +64,14 @@ def _validate_topic(t, n: int) -> list[str]:
     for key in known:
         p = persp[key]
         pw = f"{where}/{key}"
-        if not isinstance(p, dict) or not _nonempty_str(p.get("summary")):
+        if not isinstance(p, dict):
+            errors.append(f"{pw}: 값이 객체가 아님 — 기사를 못 찾았으면 키를 통째로 생략")
+            continue
+        if "points" in p:
+            errors += _optional_str_list(p["points"], pw, "points")
+        if "framing" in p and not _nonempty_str(p["framing"]):
+            errors.append(f"{pw}: framing은 문자열이어야 함 (없으면 키를 생략)")
+        if not _nonempty_str(p.get("summary")):
             errors.append(f"{pw}: summary 없음")
             continue
         sources = p.get("sources")
@@ -71,8 +88,13 @@ def validate(data: dict) -> list[str]:
     if not isinstance(data, dict):
         return ["최상위가 객체가 아님"]
     errors = []
-    if not isinstance(data.get("date"), str) or not DATE_RE.match(data["date"]):
-        errors.append(f"date 형식 오류: {data.get('date')!r} (YYYY-MM-DD)")
+    d = data.get("date")
+    try:
+        ok = isinstance(d, str) and bool(DATE_RE.match(d)) and Date.fromisoformat(d) is not None
+    except ValueError:
+        ok = False
+    if not ok:
+        errors.append(f"date 형식 오류: {d!r} (YYYY-MM-DD, 실제 날짜)")
     topics = data.get("topics")
     if not isinstance(topics, list) or not (MIN_TOPICS <= len(topics) <= MAX_TOPICS):
         count = len(topics) if isinstance(topics, list) else 0
