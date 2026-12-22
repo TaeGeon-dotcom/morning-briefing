@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-23",
+  "topics": [
+    {
+      "title": "조희대 탄핵 규탄, 대학가 총궐기",
+      "category": "정치",
+      "summary": "대법원장 탄핵소추에 반발한 대학생들이 23일 신촌 집결 후 국회 행진을 예고했다.",
+      "why_it_matters": "사법부 독립과 입법부의 탄핵권 행사가 충돌하는 사안으로, 헌법재판소 결정이 앞으로의 재판 일정과 정치 지형에 영향을 줄 수 있다.",
+      "facts": [
+        "국회는 12월 중순 조희대 대법원장 탄핵소추안을 의결했고 헌법재판소가 심판 절차를 진행 중이다.",
+        "고려대 학생총회는 탄핵 규탄 결의안을 투표 참여 2201명 중 2166명(98.41%) 찬성으로 가결했다고 보도됐다.",
+        "전국 대학 총학생회 공동행동은 23일 신촌에서 총궐기 후 국회까지 행진하겠다고 밝혔다.",
+        "12월 19일에는 탄핵 반대 집회와 찬성 집회가 각각 국회 앞과 헌재 인근에서 열렸다."
+      ],
+      "analysis": "탄핵을 추진하는 쪽은 대법원장이 사법부 신뢰를 흔든 책임을 물어야 한다고 보고, 반대하는 쪽은 사법권 침해이자 정치적 보복이라고 본다. 학생 단체의 설문(탄핵 반대 94.78%)은 주체가 학생 단체이고 참여 대학이 30여 곳에 한정돼 대표성에 한계가 있다. 보수 매체는 사법부 독립 훼손을, 진보 매체는 탄핵 사유와 민주당의 설명을 중심으로 다룬다. 최종 판단은 헌법재판소가 탄핵 사유의 중대성을 어떻게 보느냐에 달려 있다.",
+      "watch": [
+        "23일 신촌 총궐기와 국회 행진 규모",
+        "헌법재판소의 심리 일정과 결정 시기"
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "중앙일보 영문판 사설은 탄핵 추진이 정당화되기 어렵다는 입장을 냈다.",
+          "points": [
+            "민주당이 무너뜨린 것은 개인이 아니라 헌법 질서의 가치라는 주장"
+          ],
+          "framing": "사법부 독립과 민주주의 후퇴라는 틀로 탄핵을 설명하고, 여당의 책임에 초점을 둔다.",
+          "sources": [
+            {
+              "outlet": "코리아중앙데일리(중앙일보)",
+              "title": "An unjustified impeachment push",
+              "url": "https://www.koreajoongangdaily.com/bilingual-news/an-unjustified-impeachment-push-kor/13013541"
+            }
+          ]
+        },
+        "progressive": {
+          "summary": "경향신문 계열 매체는 민주당의 탄핵 사유 설명과 대학가 총궐기 일정을 비중 있게 전했다.",
+          "points": [
+            "민주당은 사법부 신뢰를 흔든 책임을 묻는 것이라고 설명했다."
+          ],
+          "framing": "탄핵의 사유를 대법원장 본인의 책임으로 제시한 정당 입장을 전하고, 학생 집회 일정도 함께 다룬다.",
+          "sources": [
+            {
+              "outlet": "주간경향",
+              "title": "민주 “조희대 탄핵은 사법부 신뢰 흔든 책임 묻는 것”",
+              "url": "https://weekly.khan.co.kr/article/202612181018001"
+            },
+            {
+              "outlet": "주간경향",
+              "title": "대학들 23일 신촌서 총궐기 후 국회로 행진, “조희대 탄핵 정치 보복”",
+              "url": "https://weekly.khan.co.kr/article/202612202221001"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "방송사는 12월 19일 국회 앞 반대 집회와 헌재 인근 찬성 집회를 함께 전했다.",
+          "points": [
+            "찬반 집회가 같은 날 열렸다."
+          ],
+          "framing": "찬반 양측의 집회 현장을 병렬로 전한다.",
+          "sources": [
+            {
+              "outlet": "SBS",
+              "title": "SBS 영문 뉴스(탄핵 찬반 집회 보도)",
+              "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008901158"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "한은 본점 이전 논란",
+      "category": "경제",
+      "summary": "정부의 2차 공공기관 지방 이전 발표를 앞두고 한국은행 본점 이전 문제를 둘러싼 갈등이 커졌다.",
+      "why_it_matters": "중앙은행의 독립성과 국토균형발전이라는 두 가치가 맞부딪치는 문제로, 대외신인도와 이전 비용에도 영향을 줄 수 있다.",
+      "facts": [
+        "정부는 23일 제2차 공공기관 지방 이전 대상과 시기 등을 발표할 예정이었다.",
+        "신현송 한은 총재는 한은이 행정기관이 아니라며 본점 이전에 반대 입장을 밝혔다.",
+        "한은은 본점 이전 비용을 약 1조원 안팎, 신축에 최소 8년 걸릴 것으로 추산했다고 보도됐다.",
+        "한국은행법은 본점 소재지를 서울로 정하고 있어 이전하려면 법 개정이 필요하다.",
+        "정부가 한은에 이전 방침을 공식 통보한 것은 아닌 것으로 전해졌다."
+      ],
+      "analysis": "한은은 본점 이전이 통화정책의 신뢰와 금융결제망 운영에 부담을 준다고 주장한다. 정부·여당은 중앙은행의 독립성은 통화정책의 독립성이지 본점 소재지와 무관하다고 반박한다. 법 개정 없이는 이전이 불가능해 국회 논의가 불가피하다. 발표 내용에 따라 갈등의 방향이 달라질 수 있다.",
+      "watch": [
+        "23일 발표에 한은 본점이 포함되는지 여부",
+        "한은 노조의 파업 투표 등 후속 대응"
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "중앙일보 영문판은 총재가 세종 이전에 반대 목소리를 냈다고 전했다.",
+          "points": [
+            "이전이 통화정책 신뢰에 미칠 영향에 대한 우려가 부각됐다."
+          ],
+          "framing": "한은 수뇌부와 역대 총재의 반대 입장을 중심으로 보도한다.",
+          "sources": [
+            {
+              "outlet": "코리아중앙데일리(중앙일보)",
+              "title": "BOK governor speaks out against relocating central bank to Sejong",
+              "url": "https://www.koreajoongangdaily.com/business/bok-governor-speaks-out-against-relocating-central-bank-to-sejong/13026654"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "통신·방송은 한은의 긴급 간부회의와 한은-재경부 충돌 양상을 전했다.",
+          "points": [
+            "한은은 행정기관이 아니라는 입장",
+            "재경부는 소관 부처라는 입장"
+          ],
+          "framing": "양측 입장을 병렬로 소개하는 사실 전달 중심이다.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "긴급 간부회의 소집…\"한은은 행정기관 아니다\"",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455098"
+            },
+            {
+              "outlet": "SBS Biz",
+              "title": "한은-재경부 충돌?…\"독립성 짓밟지 말라\" vs. \"재경부 소관부처\"",
+              "url": "https://biz.sbs.co.kr/amp/article/20000353822"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "대통령 지지율 20%대 진입",
+      "category": "정치",
+      "summary": "리얼미터 조사에서 이재명 대통령 지지율이 취임 후 최저 수준으로 내려갔다.",
+      "why_it_matters": "지지율은 국정 동력과 정치 일정 전반에 영향을 주는 지표다.",
+      "facts": [
+        "리얼미터 12월 2주차 조사에서 긍정평가는 33.2%로 취임 후 최저였다.",
+        "조희대 탄핵소추안 의결 다음 날 일간 집계는 29.6%로 처음 20%대를 기록했다.",
+        "이후 조사에서 긍정 29.3%, 부정 68.9%로 보도됐다."
+      ],
+      "analysis": "하락 시기가 대법원장 탄핵 국면과 겹친다. 다만 여론조사는 조사 기간과 방식에 따라 수치가 달라 단일 조사만으로 원인을 단정하기 어렵다. 정부·여당과 야당은 각자 다른 해석을 내놓는다.",
+      "watch": [
+        "12월 4주차 리얼미터 결과",
+        "다른 조사기관 결과와의 일치 여부"
+      ],
+      "perspectives": {
+        "progressive": {
+          "summary": "경향신문 계열은 지지율이 취임 후 최저이고 일간 집계가 20%대를 기록했다고 전했다.",
+          "points": [
+            "탄핵 의결 다음 날 일간 지지율 29.6%"
+          ],
+          "framing": "수치와 추이를 중심으로 전한다.",
+          "sources": [
+            {
+              "outlet": "주간경향",
+              "title": "이 대통령 지지율 33.2% 취임 후 최저…조희대 탄핵 다음날 29.6%",
+              "url": "https://weekly.khan.co.kr/article/202612140817011"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "연합뉴스는 탄핵 의결 다음 날 일간 지지율 29.6%를 보도했다.",
+          "points": [
+            "조희대 탄핵소추안 의결·한준호 청문회 다음 날 일간 지지율 29.6%"
+          ],
+          "framing": "조사 수치 전달에 집중한다.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "조희대 탄핵소추안 의결·한준호 청문회 다음날 일간 지지율 29.6%",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453613"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "북한 전원회의, 핵 기조 유지",
+      "category": "국제",
+      "summary": "북한이 4일간의 당 전원회의를 마치며 군사정책 변화가 없고 핵 확대 기조를 이어간다고 밝혔다.",
+      "why_it_matters": "내년 대북 정책과 한미 안보 협의의 전제가 되는 북한의 노선이 나왔다.",
+      "facts": [
+        "노동당 9기 3차 확대 전원회의가 12월 18일 평양에서 열렸다.",
+        "김정은은 폐막 회의에서 군사정책 변화가 없고 핵 확대를 이어간다는 취지로 발언했다고 조선중앙통신이 전했다.",
+        "회의는 2026년 사업을 총화하고 2027년 과업을 정하는 자리였다."
+      ],
+      "analysis": "북한은 핵 확대 노선을 공식 재확인했다. 한국과 미국의 핵 관련 협의를 무기 증강의 계기로 언급한 보도도 있어 남북·북미 관계에 대한 전망이 엇갈린다. 세부 수치와 구체 계획은 공개되지 않았다.",
+      "watch": [
+        "연초 김정은 신년 메시지",
+        "북미 대화 재개 여부"
+      ],
+      "perspectives": {
+        "wire": {
+          "summary": "코리아헤럴드는 폐막 회의에서 김정은이 군사정책과 핵 확대 기조를 유지하겠다고 했다고 전했다.",
+          "points": [
+            "군사정책 불변, 핵 확대 지속"
+          ],
+          "framing": "조선중앙통신 보도를 인용해 사실 위주로 전한다.",
+          "sources": [
+            {
+              "outlet": "코리아헤럴드",
+              "title": "N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting",
+              "url": "https://www.koreaherald.com/article/10976744"
+            }
+          ]
+        },
+        "foreign": {
+          "summary": "해외 매체는 회의 개막과 김정은의 연설을 전하며 핵 관련 발언이 주목된다고 보도했다.",
+          "points": [
+            "회의는 2027년 의제를 정하는 자리",
+            "핵 전력 강화 방안이 제안될 것이라고 국영매체가 밝혔다."
+          ],
+          "framing": "국영매체 발표에 기대어 전하며 세부 내용이 공개되지 않았다는 점을 부각한다.",
+          "sources": [
+            {
+              "outlet": "The Star",
+              "title": "North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
+              "url": "https://www.thestar.com.my/news/world/2026/12/20/north-korean-leader-kim-makes-039important-speech039-at-plenary-meeting-kcna-reports"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+              "url": "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "신임 합참의장, 전작권 전환",
+      "category": "정치",
+      "summary": "김규하 합참의장이 정치적 중립을 다짐했고, 한미는 전작권 전환 목표연도를 내년 초 SCM에서 발표하기로 했다.",
+      "why_it_matters": "전작권 전환 시기는 한미동맹의 지휘구조와 국방 정책 방향을 좌우한다.",
+      "facts": [
+        "김규하 합참의장이 22일 취임해 정치적 중립과 자주국방 능력 확보를 다짐했다고 보도됐다.",
+        "강신철 국방부 장관과 헤그세스 미 국방장관은 워싱턴 회담에서 전작권 전환 목표연도를 내년 초 SCM에서 발표하는 데 공감대를 이뤘다.",
+        "공동발표문에는 구체적인 전환 연도가 담기지 않았다.",
+        "SCM이 해를 넘기는 것은 1998년 이후 28년 만이라고 보도됐다."
+      ],
+      "analysis": "한국 정부는 조속한 전환을, 미국은 내년 SCM을 결정적 회의로 만들자는 입장을 밝혔다고 전해졌다. 일부 보도는 '조기'가 아닌 '적기'라는 표현에 주목해 입장차 가능성을 짚었다. 목표연도로 2028년이 거론되지만 공식 확정된 것은 아니다.",
+      "watch": [
+        "내년 초 제58차 SCM의 목표연도 발표 여부",
+        "미래연합사 완전운용능력 검증 결과"
+      ],
+      "perspectives": {
+        "wire": {
+          "summary": "통신사는 목표연도 발표가 내년 초 SCM으로 미뤄졌고 후속 실무 협의가 이어질 것이라고 전했다.",
+          "points": [
+            "목표연도는 내년 초 SCM에서 발표 예정"
+          ],
+          "framing": "회담 결과와 일정을 중심으로 전한다.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "목표연도 발표는 내년 초 美 SCM으로…차기 MCM 등 실무 협의 수순",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455235"
+            },
+            {
+              "outlet": "코리아헤럴드",
+              "title": "New JCS chief pledges political neutrality, efforts to build strong military",
+              "url": "https://www.koreaherald.com/article/10977719"
+            }
+          ]
+        },
+        "conservative": {
+          "summary": "중앙일보 영문판은 합참의장 후보자가 전환 조건이 충분히 성숙했다고 밝혔다고 전했다.",
+          "points": [
+            "후보자는 전환 조건이 무르익었다고 평가"
+          ],
+          "framing": "군 수뇌부의 준비 상태 발언을 비중 있게 다룬다.",
+          "sources": [
+            {
+              "outlet": "코리아중앙데일리(중앙일보)",
+              "title": "Korea ready for wartime Opcon transfer from U.S., JCS nominee says",
+              "url": "https://www.koreajoongangdaily.com/korea/korea-ready-for-wartime-opcon-transfer-from-us-jcs-nominee-says/13023245"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
