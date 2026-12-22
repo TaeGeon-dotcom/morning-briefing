@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-22",
+  "topics": [
+    {
+      "title": "샘플 주제 1",
+      "category": "경제",
+      "summary": "샘플 주제 1의 한 줄 요약입니다.",
+      "why_it_matters": "이 일이 왜 중요한지 1~2문장으로 설명합니다.",
+      "facts": [
+        "확인된 사실 1입니다.",
+        "확인된 사실 2입니다."
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "보수 언론의 시각 요약.",
+          "points": [
+            "주장 A"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "조선일보",
+              "title": "[샘플] 조선일보 기사 제목 1c",
+              "url": "https://example.com/1c"
+            }
+          ]
+        },
+        "progressive": {
+          "summary": "진보 언론의 시각 요약.",
+          "points": [
+            "주장 B"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "한겨레",
+              "title": "[샘플] 한겨레 기사 제목 1p",
+              "url": "https://example.com/1p"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "통신·방송의 보도 요약.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "[샘플] 연합뉴스 기사 제목 1w",
+              "url": "https://example.com/1w"
+            }
+          ]
+        },
+        "foreign": {
+          "summary": "해외 언론의 시각 요약.",
+          "sources": [
+            {
+              "outlet": "Reuters",
+              "title": "[샘플] Reuters 기사 제목 1f",
+              "url": "https://example.com/1f"
+            }
+          ]
+        }
+      },
+      "analysis": "분석 문단입니다.",
+      "watch": [
+        "앞으로 지켜볼 점 1"
+      ]
+    },
+    {
+      "title": "샘플 주제 2",
+      "category": "정치",
+      "summary": "샘플 주제 2의 한 줄 요약입니다.",
+      "why_it_matters": "이 일이 왜 중요한지 1~2문장으로 설명합니다.",
+      "facts": [
+        "확인된 사실 1입니다.",
+        "확인된 사실 2입니다."
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "보수 언론의 시각 요약.",
+          "points": [
+            "주장 A"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "조선일보",
+              "title": "[샘플] 조선일보 기사 제목 2c",
+              "url": "https://example.com/2c"
+            }
+          ]
+        },
+        "progressive": {
+          "summary": "진보 언론의 시각 요약.",
+          "points": [
+            "주장 B"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "한겨레",
+              "title": "[샘플] 한겨레 기사 제목 2p",
+              "url": "https://example.com/2p"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "통신·방송의 보도 요약.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "[샘플] 연합뉴스 기사 제목 2w",
+              "url": "https://example.com/2w"
+            }
+          ]
+        },
+        "foreign": {
+          "summary": "해외 언론의 시각 요약.",
+          "sources": [
+            {
+              "outlet": "Reuters",
+              "title": "[샘플] Reuters 기사 제목 2f",
+              "url": "https://example.com/2f"
+            }
+          ]
+        }
+      },
+      "analysis": "분석 문단입니다.",
+      "watch": [
+        "앞으로 지켜볼 점 1"
+      ]
+    },
+    {
+      "title": "샘플 주제 3",
+      "category": "국제",
+      "summary": "샘플 주제 3의 한 줄 요약입니다.",
+      "why_it_matters": "이 일이 왜 중요한지 1~2문장으로 설명합니다.",
+      "facts": [
+        "확인된 사실 1입니다.",
+        "확인된 사실 2입니다."
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "보수 언론의 시각 요약.",
+          "points": [
+            "주장 A"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "조선일보",
+              "title": "[샘플] 조선일보 기사 제목 3c",
+              "url": "https://example.com/3c"
+            }
+          ]
+        },
+        "progressive": {
+          "summary": "진보 언론의 시각 요약.",
+          "points": [
+            "주장 B"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "한겨레",
+              "title": "[샘플] 한겨레 기사 제목 3p",
+              "url": "https://example.com/3p"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "통신·방송의 보도 요약.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "[샘플] 연합뉴스 기사 제목 3w",
+              "url": "https://example.com/3w"
+            }
+          ]
+        },
+        "foreign": {
+          "summary": "해외 언론의 시각 요약.",
+          "sources": [
+            {
+              "outlet": "Reuters",
+              "title": "[샘플] Reuters 기사 제목 3f",
+              "url": "https://example.com/3f"
+            }
+          ]
+        }
+      },
+      "analysis": "분석 문단입니다.",
+      "watch": [
+        "앞으로 지켜볼 점 1"
+      ]
+    },
+    {
+      "title": "샘플 주제 4",
+      "category": "사회",
+      "summary": "샘플 주제 4의 한 줄 요약입니다.",
+      "why_it_matters": "이 일이 왜 중요한지 1~2문장으로 설명합니다.",
+      "facts": [
+        "확인된 사실 1입니다.",
+        "확인된 사실 2입니다."
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "보수 언론의 시각 요약.",
+          "points": [
+            "주장 A"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "조선일보",
+              "title": "[샘플] 조선일보 기사 제목 4c",
+              "url": "https://example.com/4c"
+            }
+          ]
+        },
+        "progressive": {
+          "summary": "진보 언론의 시각 요약.",
+          "points": [
+            "주장 B"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "한겨레",
+              "title": "[샘플] 한겨레 기사 제목 4p",
+              "url": "https://example.com/4p"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "통신·방송의 보도 요약.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "[샘플] 연합뉴스 기사 제목 4w",
+              "url": "https://example.com/4w"
+            }
+          ]
+        },
+        "foreign": {
+          "summary": "해외 언론의 시각 요약.",
+          "sources": [
+            {
+              "outlet": "Reuters",
+              "title": "[샘플] Reuters 기사 제목 4f",
+              "url": "https://example.com/4f"
+            }
+          ]
+        }
+      },
+      "analysis": "분석 문단입니다.",
+      "watch": [
+        "앞으로 지켜볼 점 1"
+      ]
+    },
+    {
+      "title": "샘플 주제 5",
+      "category": "IT·과학",
+      "summary": "샘플 주제 5의 한 줄 요약입니다.",
+      "why_it_matters": "이 일이 왜 중요한지 1~2문장으로 설명합니다.",
+      "facts": [
+        "확인된 사실 1입니다.",
+        "확인된 사실 2입니다."
+      ],
+      "perspectives": {
+        "conservative": {
+          "summary": "보수 언론의 시각 요약.",
+          "points": [
+            "주장 A"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "조선일보",
+              "title": "[샘플] 조선일보 기사 제목 5c",
+              "url": "https://example.com/5c"
+            }
+          ]
+        },
+        "progressive": {
+          "summary": "진보 언론의 시각 요약.",
+          "points": [
+            "주장 B"
+          ],
+          "framing": "강조점과 표현 차이.",
+          "sources": [
+            {
+              "outlet": "한겨레",
+              "title": "[샘플] 한겨레 기사 제목 5p",
+              "url": "https://example.com/5p"
+            }
+          ]
+        },
+        "wire": {
+          "summary": "통신·방송의 보도 요약.",
+          "sources": [
+            {
+              "outlet": "연합뉴스",
+              "title": "[샘플] 연합뉴스 기사 제목 5w",
+              "url": "https://example.com/5w"
+            }
+          ]
+        },
+        "foreign": {
+          "summary": "해외 언론의 시각 요약.",
+          "sources": [
+            {
+              "outlet": "Reuters",
+              "title": "[샘플] Reuters 기사 제목 5f",
+              "url": "https://example.com/5f"
+            }
+          ]
+        }
+      },
+      "analysis": "분석 문단입니다.",
+      "watch": [
+        "앞으로 지켜볼 점 1"
+      ]
+    }
+  ]
+}
